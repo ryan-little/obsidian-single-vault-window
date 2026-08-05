@@ -1,0 +1,10 @@
+{
+  "id": "single-vault-window",
+  "name": "Single Vault Window",
+  "version": "1.0.0",
+  "minAppVersion": "1.13.0",
+  "description": "Closes windows belonging to other vaults when a vault opens, so switching vaults leaves you with one window instead of a growing pile.",
+  "author": "ryan-little",
+  "authorUrl": "https://github.com/ryan-little",
+  "isDesktopOnly": true
+}
